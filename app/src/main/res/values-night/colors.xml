@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark palette (indigo brand) -->
+    <color name="brand_primary">#BAC3FF</color>
+    <color name="brand_on_primary">#08218A</color>
+    <color name="brand_primary_container">#293CA0</color>
+    <color name="brand_on_primary_container">#DEE0FF</color>
+    <color name="brand_secondary">#C4C5DD</color>
+    <color name="brand_on_secondary">#2D2F42</color>
+    <color name="brand_secondary_container">#434559</color>
+    <color name="brand_on_secondary_container">#E0E1F9</color>
+    <color name="brand_surface">#121318</color>
+    <color name="brand_on_surface">#E4E1E9</color>
+</resources>

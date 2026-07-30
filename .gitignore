@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.navigation/
+
+# Local configuration (SDK path, signing secrets)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Kotlin
+.kotlin/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Logs and profiling output
+*.log
+*.hprof

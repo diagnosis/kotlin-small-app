@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TodoApp</string>
+
+    <!-- Login screen -->
+    <string name="login_subtitle">Sign in to manage your tasks</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Log in</string>
+    <string name="error_empty_input">Enter username and password</string>
+
+    <!-- Task screen -->
+    <string name="welcome_format">Hello, %1$s</string>
+    <string name="hint_new_task">New task</string>
+    <string name="btn_add">Add</string>
+    <string name="active_count_format">Active: %1$d</string>
+</resources>
